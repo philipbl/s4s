@@ -21,30 +21,37 @@ members:
   - name: Nancy Daher
     email: nancy.daher@utah.edu
     affiliation: University of Utah
+    photo: /images/committee/nancy-daher.jpg
 
   - name: Maura Hahnenberger
     email: maura.hahnenberger@slcc.edu
     affiliation: Salt Lake Community College
+    photo: /images/committee/maura-hahnenberger.jpg
 
   - name: Randy Martin
     email: randy.martin@usu.edu
     affiliation: Utah State University (Logan)
+    photo: /images/committee/randy-martin.jpg
 
   - name: Demetrios Pagonis
     email: demetriospagonis@weber.edu
     affiliation: Weber State University (Treasurer)
+    photo: /images/committee/demetrios-pagonis.jpg
 
   - name: Darrell Sonntag
     email: darrell_sonntag@byu.edu
     affiliation: Brigham Young University
+    photo: /images/committee/darrell-sonntag.jpg
 
   - name: Ryan Thalman
     email: ryan.thalman@snow.edu
     affiliation: Snow College
+    photo: /images/committee/ryan-thalman.jpg
 
   - name: Philip Lundrigan
     email: lundrigan@byu.edu
     affiliation: Brigham Young University (Webmaster)
+    photo: /images/committee/philip-lundrigan.jpg
 
 past_members:
   - name: Kathy Sward
