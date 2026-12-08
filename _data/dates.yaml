@@ -4,10 +4,10 @@
 
 conference_number: 11th
 year: 2027
-conference:            # day and date, e.g. Thursday, March 26
-conference_location:   # e.g. Brigham Young University
-abstract:              # abstract deadline, e.g. February 13
-registration:          # early registration deadline, e.g. March 18
+conference: Thursday, April 1   # day and date, e.g. Thursday, March 26
+conference_location: University of Utah   # e.g. Brigham Young University
+abstract: February 12  # abstract deadline, e.g. February 13
+registration: March 18  # early registration deadline, e.g. March 18
 
 # Set to true to say "A remote option is available for oral sessions."
 remote_option: false

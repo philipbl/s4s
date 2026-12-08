@@ -7,7 +7,8 @@ abstract_form:
 
 # The registration store. 2026 used:
 # https://secure.touchnet.com/C20249_ustores/web/store_main.jsp?STOREID=107
-registration:
+registration: https://secure.touchnet.com/C20249_ustores/web/store_main.jsp?STOREID=107
 
-# Where people can donate to the conference.
-donate:             # once set, "Support the conference" buttons and a footer link appear
+# Where people can donate to the conference. Once set, "Support the conference"
+# buttons and a footer link appear.
+donate: https://securelb.imodules.com/s/953/dream125/aa17/index-no-header.aspx?sid=953&gid=16&pgid=1866&cid=3608&appealcode=WSUMain&appealcode=AirQualityConf&dids=849&bledit=1
