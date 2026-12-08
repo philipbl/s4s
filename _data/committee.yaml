@@ -10,9 +10,21 @@ members:
     email: redie@utah.gov
     affiliation: Utah Division of Air Quality (Overall Coordinator)
 
+  - name: Alex Anderson
+    email: alexanderson@utah.gov
+    affiliation: Utah Division of Air Quality
+
+  - name: Ryan Bares
+    email: rbares@utah.gov
+    affiliation: Utah Division of Air Quality
+
   - name: Nancy Daher
     email: nancy.daher@utah.edu
     affiliation: University of Utah
+
+  - name: Maura Hahnenberger
+    email: maura.hahnenberger@slcc.edu
+    affiliation: Salt Lake Community College
 
   - name: Randy Martin
     email: randy.martin@usu.edu
@@ -26,10 +38,6 @@ members:
     email: darrell_sonntag@byu.edu
     affiliation: Brigham Young University
 
-  - name: Kathy Sward
-    email: kathy.sward@nurs.utah.edu
-    affiliation: University of Utah
-
   - name: Ryan Thalman
     email: ryan.thalman@snow.edu
     affiliation: Snow College
@@ -39,6 +47,10 @@ members:
     affiliation: Brigham Young University (Webmaster)
 
 past_members:
+  - name: Kathy Sward
+    email: kathy.sward@nurs.utah.edu
+    affiliation: University of Utah
+
   - name: Kerry Kelly
     email: kelly@eng.utah.edu
     affiliation: University of Utah

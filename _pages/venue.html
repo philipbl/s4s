@@ -3,27 +3,79 @@ layout: default
 title: Venue
 ---
 {% comment %}
-  Directions change with each year's host, so write them here once the
-  location is set in _data/dates.yaml. The 2026 page (BYU's Engineering
-  Building, with parking and transit maps) is archived at past/2026/venue/
-  and is a good model: a section per way of getting there, each with a
-  `split split--media` layout and a photo or map beside the text.
+  Directions change with each year's host, so rewrite this page when the
+  location in _data/dates.yaml changes. The 2026 page (BYU's Engineering
+  Building, with parking and transit maps) is archived at past/2026/venue/.
+  2027: University Guest House & Conference Center at the University of Utah.
+  Douglas Ballroom: main conference. Granite Ballroom: poster session.
+  Replace the parking paragraph with where attendees should park once it is
+  known.
 {% endcomment %}
 {% assign d = site.data.dates %}
 {% capture lede %}{% include event-summary.html %}{% endcapture %}
 {% include page-header.html eyebrow="Venue" title="Getting to the conference" lede=lede %}
 
 <div class="wrap">
-    <section class="section section--tight">
-        {% if d.conference_location %}
+    <section class="section section--tight split split--aside">
         <div class="prose">
-            <h2>{{ d.conference_location }}</h2>
-            <p>The {{ d.year }} conference will be held at {{ d.conference_location }}. Directions, parking, and
-                public transportation details will be posted here.</p>
+            <h2>University Guest House &amp; Conference Center</h2>
+            <p>The {{ d.year }} conference will be held at the University of Utah's
+                University Guest House &amp; Conference Center in Salt Lake City. The Guest House
+                sits on the east side of campus, in historic Fort Douglas, just south of the
+                Health Sciences campus.</p>
+            <p>The main conference is in the Douglas Ballroom, and the poster session is in
+                the Granite Ballroom.</p>
         </div>
-        {% else %}
-        <p class="lede">The location of the {{ d.year }} conference is TBD. Directions, parking, and public
-            transportation details will be posted here once it is set.</p>
-        {% endif %}
+
+        <aside class="callout">
+            <p class="callout__label">Address</p>
+            <p class="callout__value">University Guest House</p>
+            <p>110 Fort Douglas Blvd<br>Salt Lake City, UT 84113</p>
+            <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&amp;query=University+Guest+House+110+Fort+Douglas+Blvd+Salt+Lake+City+UT+84113">Open in Maps</a>
+        </aside>
+    </section>
+</div>
+
+<section class="section section--tint">
+    <div class="wrap">
+        <h2>The conference space</h2>
+        <div class="cards">
+            <article class="card">
+                <h3>Douglas Ballroom</h3>
+                <p>The main conference is held in the Douglas Ballroom.</p>
+            </article>
+
+            <article class="card">
+                <h3>Granite Ballroom</h3>
+                <p>The poster session is held in the Granite Ballroom.</p>
+            </article>
+
+            <article class="card">
+                <h3>Staying at the Guest House</h3>
+                <p>The Guest House is also a hotel, so out-of-town attendees can stay in
+                    the same building as the conference. Rooms are booked through the
+                    <a href="https://www.universityguesthouse.com/">University Guest House</a>.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<div class="wrap">
+    <section class="section split">
+        <h2>Getting there</h2>
+        <div class="prose">
+            <h3>Public transportation</h3>
+            <p>The Guest House is about an eight-minute walk from the Fort Douglas TRAX
+                station on the Red Line. From the station, cross the white 2002 Olympic
+                Legacy Bridge and follow the signs to the University Guest House.</p>
+            <p>From Salt Lake City International Airport, take the TRAX Green Line to
+                Courthouse station, then transfer to the Red Line toward University
+                Medical Center and get off at Fort Douglas. Check schedules and fares at
+                <a href="https://www.rideuta.com/">rideuta.com</a>.</p>
+
+            <h3>Car</h3>
+            <p>Parking near the Guest House is limited. Details on where to park will be
+                posted here before the conference.</p>
+        </div>
     </section>
 </div>
