@@ -1,0 +1,22 @@
+# Topic areas, as offered on the abstract submission form. Shown on the
+# homepage. Presenters pick one primary area (or "Other") and up to three
+# secondary areas.
+
+primary:
+  - Scientific research
+  - Air quality policy
+  - Emission reduction programs
+
+secondary:
+  - Air quality modeling
+  - Dust (PM 10)
+  - Emission sources and inventories
+  - Fine particulate matter (PM 2.5)
+  - Health impacts
+  - Indoor air quality
+  - Meteorology
+  - Ozone
+  - Policy and rulemaking
+  - Public programs and outreach
+  - State implementation plans
+  - Transportation

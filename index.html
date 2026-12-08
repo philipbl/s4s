@@ -107,22 +107,25 @@ layout: default
     <div class="wrap">
         <p class="eyebrow">The format</p>
         <h2>What to expect</h2>
+        {% comment %} Topic areas are listed in _data/topics.yaml. {% endcomment %}
         <div class="cards">
             <article class="card">
-                <h3>Topics</h3>
-                <p>The subject of this conference is air science. While it focuses on
-                    issues important to Utah and the Intermountain West, we also welcome
-                    presentations on related air quality topics.</p>
-                <ul class="tags">
-                    <li>Atmospheric chemistry</li>
-                    <li>Health impacts</li>
-                    <li>Meteorology</li>
-                    <li>Emissions</li>
-                    <li>Modeling</li>
-                    <li>Public policy</li>
-                </ul>
+                <div class="split">
+                    <div>
+                        <h3>Topics</h3>
+                        <p>Talks and posters cover {% for t in site.data.topics.primary %}{% if forloop.last %}and {% endif %}{{ t | downcase }}{% unless forloop.last %}, {% endunless %}{% endfor %}.
+                            The focus is on issues important to Utah and the Intermountain West,
+                            and we also welcome presentations on related air quality topics.</p>
+                    </div>
+                    <ul class="tags">
+                        {% for t in site.data.topics.secondary %}<li>{{ t }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
             </article>
+        </div>
 
+        <div class="cards">
             <article class="card">
                 <h3>Oral sessions</h3>
                 <p>There are no parallel sessions. Oral presentations should be
