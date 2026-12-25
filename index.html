@@ -144,36 +144,63 @@ layout: default
     </div>
 </section>
 
+{% comment %}
+  A row of photos that scrolls sideways. Swiping and the keyboard work without
+  the script; it only adds the arrow buttons. Photos are in _data/photos.yaml.
+{% endcomment %}
 <section class="section">
     <div class="wrap">
-        <p class="eyebrow">From our community</p>
-        <h2>Air quality research in Utah</h2>
+        <div class="photos-head">
+            <div>
+                <p class="eyebrow">From our community</p>
+                <h2 id="photos-title">Air quality research in Utah</h2>
+            </div>
+            <div class="photos-arrows" hidden>
+                <button type="button" aria-label="Previous photos">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                </button>
+                <button type="button" aria-label="More photos">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
 
-        <div class="gallery">
+        <div class="photos" role="region" aria-labelledby="photos-title" tabindex="0">
+            {% for p in site.data.photos %}
             <figure>
-                <img src="{% link images/snow_drone.jpg %}" alt="An air quality measuring drone on a snowy sidewalk" loading="lazy">
-                <figcaption>An air quality measuring drone built by Dr. Thalman at Snow College.</figcaption>
+                <img src="{{ p.image | relative_url }}" alt="{{ p.alt | escape }}" loading="lazy"{% if p.crop == "top" %} class="crop-top"{% endif %}>
+                <figcaption>{{ p.caption }}</figcaption>
             </figure>
-            <figure>
-                <img class="crop-top" src="{% link images/snow_rocket.jpg %}" alt="An air quality measuring rocket on its launch pad" loading="lazy">
-                <figcaption>An air quality measuring rocket, also built by Dr. Thalman at Snow College.</figcaption>
-            </figure>
-            <figure>
-                <img src="{% link images/byu-diesel-emissions.jpg %}" alt="Roadside emissions sampling station with an overhead exhaust inlet next to a passing heavy-duty diesel truck" loading="lazy">
-                <figcaption>A heavy-duty diesel truck emissions system built by students of Dr. Sonntag and Dr. Lundrigan at BYU.</figcaption>
-            </figure>
-            <figure>
-                <img src="{% link images/winter-inversion-plume.jpg %}" alt="A tall plume rising from an industrial site into a flat layer of cloud above a snow-covered plain" loading="lazy">
-                <figcaption>A plume rising into a winter inversion. Photo by Dr. Martin at Utah State University.</figcaption>
-            </figure>
-            <figure>
-                <img src="{% link images/poster-ammonia-cache-valley.jpg %}" alt="Three students standing beside their poster, Ambient Ammonia in Cache Valley, on an easel" loading="lazy">
-                <figcaption>Utah State University students with their poster on ambient ammonia in Cache Valley.</figcaption>
-            </figure>
-            <figure>
-                <img src="{% link images/winter-monitoring-station.jpg %}" alt="Two researchers in winter gear at a solar-powered air monitoring station in deep snow" loading="lazy">
-                <figcaption>Researchers checking a solar-powered air monitoring station. Photo by Dr. Martin at Utah State University.</figcaption>
-            </figure>
+            {% endfor %}
         </div>
     </div>
 </section>
+
+<script>
+    (() => {
+        const row = document.querySelector(".photos");
+        const arrows = document.querySelector(".photos-arrows");
+        const [previous, next] = arrows.children;
+
+        // Move by as many whole photos as fit in the row.
+        const move = (direction) => {
+            const [first, second] = row.children;
+            const step = second.offsetLeft - first.offsetLeft;
+            row.scrollBy({ left: direction * step * Math.max(1, Math.floor(row.clientWidth / step)) });
+        };
+
+        // aria-disabled, unlike disabled, keeps keyboard focus on the button.
+        const update = () => {
+            const end = row.scrollWidth - row.clientWidth;
+            previous.setAttribute("aria-disabled", row.scrollLeft <= 2);
+            next.setAttribute("aria-disabled", row.scrollLeft >= end - 2);
+        };
+
+        previous.addEventListener("click", () => move(-1));
+        next.addEventListener("click", () => move(1));
+        row.addEventListener("scroll", update, { passive: true });
+        window.addEventListener("resize", update);
+        update();
+        arrows.hidden = false;
+    })();
+</script>
