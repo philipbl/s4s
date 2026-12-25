@@ -1,0 +1,68 @@
+# Photos in the "Air quality research in Utah" row on the homepage, in order.
+# Photos are cropped to 4:3. Set crop: top to keep the top of a tall photo.
+# Strip location data from new photos before adding them.
+
+- image: /images/community/dust-lake-bed.jpg
+  alt: Clouds of dust blowing across a cracked, dry lake bed under a dark sky
+  caption: Dust blowing across a dry lake bed. Photo from Kevin Perry.
+
+- image: /images/snow_drone.jpg
+  alt: An air quality measuring drone on a snowy sidewalk
+  caption: An air quality measuring drone built by Dr. Thalman at Snow College.
+
+- image: /images/community/utah-lake-water-sample.jpg
+  alt: A person in gloves crouching on a rocky shore to fill a sample bottle beside floating algae
+  caption: Collecting a water sample during a harmful algal bloom at Utah Lake. Photo from Donald Olsen.
+
+- image: /images/winter-monitoring-station.jpg
+  alt: Two researchers in winter gear at a solar-powered air monitoring station in deep snow
+  caption: Researchers checking a solar-powered air monitoring station. Photo by Dr. Martin at Utah State University.
+
+- image: /images/community/roadside-emissions-setup.jpg
+  alt: A person in a hard hat and safety vest adjusting instruments beside a road as a semi truck passes
+  caption: Setting up roadside equipment to measure vehicle emissions. Photo from Darrell Sonntag.
+
+- image: /images/community/great-salt-lake-tower.jpg
+  alt: A tall, thin instrument tower standing on a flat, dry lake bed with mountains in the distance
+  caption: An instrument tower on the dry bed of the Great Salt Lake. Photo from Sebastian Hoch.
+
+- image: /images/winter-inversion-plume.jpg
+  alt: A tall plume rising from an industrial site into a flat layer of cloud above a snow-covered plain
+  caption: A plume rising into a winter inversion. Photo by Dr. Martin at Utah State University.
+
+- image: /images/community/superbox-field-unit.jpg
+  alt: A wheeled equipment case topped with a solar panel, next to a small trailer of weather instruments in dry grass
+  caption: The “Superbox,” a portable unit that measures ozone and nitrogen oxides. Photo from Colin Johnson.
+
+- image: /images/byu-diesel-emissions.jpg
+  alt: Roadside emissions sampling station with an overhead exhaust inlet next to a passing heavy-duty diesel truck
+  caption: A heavy-duty diesel truck emissions system built by students of Dr. Sonntag and Dr. Lundrigan at BYU.
+
+- image: /images/community/dust-storm-valley.jpg
+  alt: A gray wall of dust covering half of a city, seen from a grassy hillside
+  caption: A dust storm moving over a city, seen from the foothills. Photo from Kevin Perry.
+
+- image: /images/snow_rocket.jpg
+  alt: An air quality measuring rocket on its launch pad
+  caption: An air quality measuring rocket, also built by Dr. Thalman at Snow College.
+  crop: top
+
+- image: /images/community/utah-lake-air-samplers.jpg
+  alt: Air samplers on tripods and a metal instrument shelter on the shore of a calm lake
+  caption: Air samplers beside Utah Lake during a harmful algal bloom. Photo from Donald Olsen.
+
+- image: /images/poster-ammonia-cache-valley.jpg
+  alt: Three students standing beside their poster, Ambient Ammonia in Cache Valley, on an easel
+  caption: Utah State University students with their poster on ambient ammonia in Cache Valley.
+
+- image: /images/community/freeway-remote-sensing.jpg
+  alt: Sensors on both sides of a freeway ramp marked off with striped barriers, with sunlit mountains behind
+  caption: Remote sensors measuring vehicle emissions on a freeway ramp. Photo from Niranjan Vescio.
+
+- image: /images/community/great-salt-lake-soil-moisture.jpg
+  alt: A smiling researcher holding a sprayer on a dry lake bed, with a dust-measuring instrument on the ground
+  caption: Testing how soil moisture affects dust from the Great Salt Lake playa. Photo from Thorn Merrill.
+
+- image: /images/community/snow-chamber.jpg
+  alt: A chest freezer with clear windows in its lid, connected to gas cylinders and a control box
+  caption: A snow chamber built from a chest freezer, for studying organic emissions. Photo from KarLee Zager.
